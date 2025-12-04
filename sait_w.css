@@ -1,0 +1,975 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100vw;
+    height: 20vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+nav{
+    width: 85%;
+    height: 85%;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    width: 25%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+ul li{
+    text-decoration: none;
+    list-style: none;
+}
+
+ul li a{
+    text-decoration: none;
+    list-style: none;
+
+    transition: 0.5s all ease;
+}
+
+ul li a:hover{
+    color: #adadad;
+}
+
+.final_head{
+    width: 35%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.final_head li a{
+    text-decoration: none;
+    list-style: none;
+
+    transition: 0.5s all ease;
+}
+
+.final_head li a:hover{
+     color: #adadad;
+}
+
+.final_head li{
+    text-decoration: none;
+    list-style: none;
+}
+
+main{
+    width: 100vw;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: baseline;
+
+}
+
+/* ------------------------------------ */
+
+.cartinka{
+    width: 100%;
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(resours/images/1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.center_cartinka{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+}
+
+.text_chtuki{
+    height: 10%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+/* ------------------------------------ */
+
+.tasti{
+    width: 100%;
+    height: 300vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.center_tasti{
+    width: 80%;
+    height: 95%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.assorti{
+    width: 60%;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.div{
+    width: 100%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+.liniya{
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cartocki_ya_ebala{
+    width: 300px;
+    height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.cheto_tam_testi{
+    width: 300px;
+    height: 55px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #1A1A1A;
+
+    font-size: 1.2em;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #FFFFFF;
+
+    transition: 0.5s all ease-in-out;
+    border: none;
+}
+
+.cheto_tam_testi:hover{
+    background-color: #ffffff;
+
+    font-size: 1.2em;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #000000;
+}
+
+/* -------------------------------------------------------- */
+.analog{
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(resours/images/2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.center_analog{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.verh{
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+
+
+}
+
+.zagalovki{
+    width: 100%;
+    height: 150px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.now_analog_but{
+    width: 180px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #7E6E45;
+    color: #ffffff;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-style: none;
+
+    transition: 0.5s all ease-in-out;
+}
+
+.now_analog_but:hover{
+    background-color: #ffffff;
+    color: #7E6E45;
+}
+
+.round-text{
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #7E6E45;
+    border-radius: 100px;
+}
+
+.o_shar{
+    width: 59px;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 12px;
+
+    color: #ffffff;
+    line-height: 21px;
+    text-align: center;
+}
+
+/* ------------------------------------ */
+
+.rieable{
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #312F2E;
+}
+
+.center_rieable{
+    width: 80%;
+    height: 70%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text_bely_bg{
+    width: 35%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ffffff;
+}
+
+.center_texta_y{
+    width: 60%;
+    height: 70%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.image_mage{
+    width: 65%;
+    height: 100%;
+}
+
+/* ------------------------------------ */
+
+.section{
+    width: 100vw;
+    height: 200vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #FFFFFF;
+}
+
+.center_section{
+    width: 80%;
+    height: 60%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.zagalovok_secti{
+    width: 60%;
+    height: 10%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pinter{
+    width: 100%;
+    height: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.div_dva{
+    width: 100%;
+    height:  650px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.w_q{
+    width: 522px;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.w_q2{
+    width: 100%;
+    height: 690px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.me_wome{
+    width: 522px;
+    height: 647px;
+}
+
+.hz_che{
+    width: 100%;
+    height: auto;
+}
+
+/* ------------------------------------ */
+
+.mujic{
+    width: 100vw;
+    height: 75vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(resours/images/4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.center_mujic{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.center_mujic .zagalovok{
+    width: 55%;
+}
+
+/* ------------------------------------- */
+
+.search{
+    width: 100vw;
+    height: 75vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #CED3CA;
+
+}
+
+.center_search{
+    width: 80%;
+    height: 60%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text_searcha{
+    width: 50%;
+    height: 135px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+
+.search_menu{
+    width: 50%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.search_text{
+    width: 80%;
+    height: 50px;
+
+    background-color: #ffffff;
+    border-width: 1px;
+    border-color: #000;
+
+
+}
+
+.strelka{
+    width: 20%;
+    height: 50px;
+
+    background-color: #FFFFFF;
+    border-width: 1px;
+    border-color: #000;
+
+
+}
+
+/* ------------------------------------- */
+
+footer{
+    width: 100vw;
+    height: 40vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.center_footer{
+    width: 80%;
+    height: 80%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.levo{
+    width: 40%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.div_2{
+    height: 70%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.div_2 a{
+    text-decoration: none;
+    color: #1A1A1A;
+}
+
+.pravo{
+    width: 30%;
+    height: 60%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.s_logo{
+    width: 100%;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vsykoe_textovoe{
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.icon_smm{
+    width: 60%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* Adaptive for mobile */
+
+@media (min-width: 320px) and (max-width: 425px){
+    header{
+        height: 30vh;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav{
+        width: 90%;
+        height: 60%;
+
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    ul{
+        width: 80%;
+    }
+
+    .final_head{
+        width: 80%;
+    }
+
+    .cartinka{
+        height: 60vh;
+
+
+    }
+
+    .tasti{
+        height: 1100vh;
+    }
+
+    .center_tasti{
+        height: 99%;
+    }
+
+    .assorti{
+        width: 80%;
+        height: 1%;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .div{
+        width: 100%;
+        height: 99%;
+        
+        align-items: center;
+    }
+
+    .liniya{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .analog{
+        height: 70vh;
+
+    }
+
+    .zagalovki{
+        height: 500px;
+    }
+
+    .image_mage{
+        display: none;
+    }
+
+    .text_bely_bg{
+        width: 100%;
+    }
+
+    .rieable{
+        background-color: #FFFFFF;
+
+        text-align: center;
+    }
+
+    .mujic{
+        background: linear-gradient(#3d3b3b,#1A1A1A);
+    }
+
+    .center_mujic{
+        width: 75%;
+        height: 40%;
+
+
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .center_mujic .zagalovok{
+        width: 80%;
+        font-size: 24px;
+    }
+
+    .center_search{
+        width: 90%;
+        height: 45%;
+
+
+    }
+
+    .text_searcha{
+        width: 100%;
+    }
+
+    footer{
+        height: 100vh;
+    }
+
+    .levo{
+        width: 100%;
+
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .pravo{
+        width: 100%;
+        height: 40%;
+
+        align-items: center;
+    }
+
+    .vsykoe_textovoe{
+        align-items: center;
+    }
+
+    .center_footer{
+        height: 95%;
+
+        flex-direction: column;
+    }
+
+
+}
+
+@media (min-width: 425px) and (max-width: 768px){
+
+    nav{
+      width: 95%;  
+    }
+
+    ul{
+        width: 30%;
+    }
+
+    .final_head{
+        width: 30%;
+    }
+
+    .tasti{
+        height: 600vh;
+    }
+
+    .center_tasti{
+        height: 90%;
+    }
+
+    .assorti{
+        width: 90%;
+    }
+
+    .analog{
+        height: 60vh;
+
+        background-image: none;
+        background-color: #3d3d32;
+    }
+
+    .zagalovki{
+        height: 60%;
+    }
+
+    .image_mage{
+        display: none;
+    }
+
+    .rieable{
+        height: 60vh;
+    }
+
+    .text_bely_bg{
+        width: 100%;
+    }
+
+    .center_mujic{
+        height: 80%;
+
+        justify-content: space-around;
+    }
+
+    .center_mujic .zagalovok{
+        text-align: center;
+    }
+
+    .pravo{
+        width: 40%;
+    }
+
+    footer{
+        height: 60vh;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px){
+
+    .tasti{
+        height: 550vh;
+    }
+
+    .div{
+        width: 80%;
+
+    }
+
+
+
+}
+
+@media (min-width: 1024px) and (max-width: 1440px){
+
+    .tasti{
+        height: 270vh;
+    }
+
+    .div{
+        width: 100%;
+
+        
+    }
+
+    .liniya{
+        flex-wrap: nowrap;
+    }
+
+}
+
+
+/* ------------------------------------- */
+
+.just_bl_txt{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #2A2A2A;
+}
+
+.white_punk{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.2em;
+
+    color: #FFFFFF;
+}
+
+.zagalovok{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 2.2em;
+
+    color: #FFFFFF;
+
+}
+
+.zagalovok_end{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 2.2em;
+
+    color: #1A1A1A;
+
+}
+
+.white_punk_h{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 0.9em;
+
+    color: #FFFFFF;
+}
+
+.imya{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #2A2A2A;
+}
+
+.gray_doping{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #A8A8A8;
+}
+
+.price_cartoki{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 0.8em;
+
+    color: #2A2A2A;
+}
+
+.red_tupak{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 0.8em;
+
+    color: #FF3451;
+}
+
+.assorti li{
+    list-style: none;
+    
+}
+
+.black_vibran{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #1A1A1A;
+}
+
+.gray_nevran{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #B3B3B3;
+    text-decoration: none;
+}
+
+.sw_me{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.sw_me_b{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1em;
+
+    color: #1A1A1A;
+    text-decoration: underline;
+}
